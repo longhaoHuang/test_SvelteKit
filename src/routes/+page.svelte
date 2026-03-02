@@ -68,7 +68,9 @@
             </div>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6">
+       
+    </div>
+ <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6">
             <BillingChart type="pie" title="支出分类占比" />
 
             <BillingChart type="line" title="每日支出趋势" />
@@ -77,8 +79,6 @@
                 <BillingChart type="bar" title="每日支出对比" />
             </div>
         </div>
-    </div>
-
     <div class="mt-8 bg-white rounded shadow overflow-hidden">
         <table class="w-full text-left">
             <thead class="bg-gray-100">
